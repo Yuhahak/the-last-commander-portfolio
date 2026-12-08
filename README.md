@@ -12,69 +12,18 @@
 
 ## 스크립트 허브
 
-파일 이름을 누르면 해당 스크립트로 이동합니다.
+폴더를 누르면 해당 영역의 스크립트 목록으로 이동합니다. 아래에서 다루는 핵심 파일은 설명 문단에 따로 연결해 두었습니다.
 
-### Combat — 스킬·데미지 계산과 직업별 실행
-- [`SkillCombatResolver.cs`](Scripts/Combat/SkillCombatResolver.cs)
-- [`DamageContext.cs`](Scripts/Combat/DamageContext.cs)
-- [`CombatTargeting.cs`](Scripts/Combat/CombatTargeting.cs)
-- [`BasicAttackDamageRules.cs`](Scripts/Combat/BasicAttackDamageRules.cs)
-- [`ProjectileCombatProfile.cs`](Scripts/Combat/ProjectileCombatProfile.cs)
-- [`ProjectileSpawnRequest.cs`](Scripts/Combat/ProjectileSpawnRequest.cs)
-- [`KnightBasicCombatHandler.cs`](Scripts/Combat/KnightBasicCombatHandler.cs)
-- [`KnightSkillCombatHandler.cs`](Scripts/Combat/KnightSkillCombatHandler.cs)
-- [`IceMageBasicCombatHandler.cs`](Scripts/Combat/IceMageBasicCombatHandler.cs)
-- [`IceMageSkillCombatHandler.cs`](Scripts/Combat/IceMageSkillCombatHandler.cs)
-- [`MageSkillCombatHandler.cs`](Scripts/Combat/MageSkillCombatHandler.cs)
-
-### Combat/Modifiers — 성장 카드 전투 보정치
-- [`HeroCombatModifiers.cs`](Scripts/Combat/Modifiers/HeroCombatModifiers.cs)
-- [`CommonCombatModifiers.cs`](Scripts/Combat/Modifiers/CommonCombatModifiers.cs)
-- [`BasicAttackCombatModifiers.cs`](Scripts/Combat/Modifiers/BasicAttackCombatModifiers.cs)
-- [`SkillCombatModifiers.cs`](Scripts/Combat/Modifiers/SkillCombatModifiers.cs)
-- [`KnightCombatModifiers.cs`](Scripts/Combat/Modifiers/KnightCombatModifiers.cs)
-- [`IceMageCombatModifiers.cs`](Scripts/Combat/Modifiers/IceMageCombatModifiers.cs)
-- [`MageCombatModifiers.cs`](Scripts/Combat/Modifiers/MageCombatModifiers.cs)
-- [`ArcherCombatModifiers.cs`](Scripts/Combat/Modifiers/ArcherCombatModifiers.cs)
-- [`BardCombatModifiers.cs`](Scripts/Combat/Modifiers/BardCombatModifiers.cs)
-- [`BattleClericCombatModifiers.cs`](Scripts/Combat/Modifiers/BattleClericCombatModifiers.cs)
-- [`LaserCombatModifiers.cs`](Scripts/Combat/Modifiers/LaserCombatModifiers.cs)
-- [`LightningMageCombatModifiers.cs`](Scripts/Combat/Modifiers/LightningMageCombatModifiers.cs)
-- [`NinjaCombatModifiers.cs`](Scripts/Combat/Modifiers/NinjaCombatModifiers.cs)
-
-### Monster — 보스 시그니처 패턴
-- [`IMonsterSignatureCooldown.cs`](Scripts/Monster/IMonsterSignatureCooldown.cs)
-- [`IMonsterPoolReset.cs`](Scripts/Monster/IMonsterPoolReset.cs)
-- [`HarpyQueenDiveStrikeBehavior.cs`](Scripts/Monster/HarpyQueenDiveStrikeBehavior.cs)
-- [`AlphaWolfPackCallBehavior.cs`](Scripts/Monster/AlphaWolfPackCallBehavior.cs)
-- [`KingSlimeSplitBehavior.cs`](Scripts/Monster/KingSlimeSplitBehavior.cs)
-
-### Spawn — 오브젝트 풀·웨이브 스폰·GC 절감
-- [`BattleObjectPool.cs`](Scripts/Spawn/BattleObjectPool.cs)
-- [`MonsterSpawner.cs`](Scripts/Spawn/MonsterSpawner.cs)
-- [`YieldCache.cs`](Scripts/Spawn/YieldCache.cs)
-- [`CombatVfxParticleCache.cs`](Scripts/Spawn/CombatVfxParticleCache.cs)
-
-### Loading — 전투 씬 로딩 게이트
-- [`BattleSceneLoadGate.cs`](Scripts/Loading/BattleSceneLoadGate.cs)
-- [`SceneLoader.cs`](Scripts/Loading/SceneLoader.cs)
-- [`StageManager.cs`](Scripts/Loading/StageManager.cs)
-
-### Audio — 전투 SFX·프리로드
-- [`CombatAudio.cs`](Scripts/Audio/CombatAudio.cs)
-- [`AudioCatalog.cs`](Scripts/Audio/AudioCatalog.cs)
-
-### Data — ScriptableObject·상수
-- [`SkillData.cs`](Scripts/Data/SkillData.cs)
-- [`BasicAttackData.cs`](Scripts/Data/BasicAttackData.cs)
-- [`HeroData.cs`](Scripts/Data/HeroData.cs)
-- [`HeroIds.cs`](Scripts/Data/HeroIds.cs)
-- [`MonsterData.cs`](Scripts/Data/MonsterData.cs)
-
-### Editor — 데이터 생성·자동 플레이·WebGL 최적화
-- [`MonsterRosterGenerator.cs`](Scripts/Editor/MonsterRosterGenerator.cs)
-- [`BattleAutoPlayEditorWindow.cs`](Scripts/Editor/BattleAutoPlayEditorWindow.cs)
-- [`WebGLTextureOptimizer.cs`](Scripts/Editor/WebGLTextureOptimizer.cs)
+| 폴더 | 내용 |
+|---|---|
+| [`Scripts/Combat/`](Scripts/Combat/) | 스킬·데미지 계산과 직업별 실행 로직 |
+| [`Scripts/Combat/Modifiers/`](Scripts/Combat/Modifiers/) | 성장 카드로 누적되는 전투 보정치 |
+| [`Scripts/Monster/`](Scripts/Monster/) | 보스 시그니처 패턴과 공통 인터페이스 |
+| [`Scripts/Spawn/`](Scripts/Spawn/) | 오브젝트 풀, 웨이브 스폰, GC 절감 유틸 |
+| [`Scripts/Loading/`](Scripts/Loading/) | 전투 씬 로딩 게이트와 셋업 순서 |
+| [`Scripts/Audio/`](Scripts/Audio/) | 전투 SFX 재생과 입장 전 프리로드 |
+| [`Scripts/Data/`](Scripts/Data/) | ScriptableObject 데이터 정의, HeroIds 상수 |
+| [`Scripts/Editor/`](Scripts/Editor/) | 데이터 생성, 자동 플레이 검증, WebGL 텍스처 최적화 툴 |
 
 ## 전투 파이프라인
 

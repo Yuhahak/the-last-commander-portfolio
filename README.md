@@ -8,7 +8,9 @@
 | 엔진 | Unity 6 (6000.0.63f1), URP 2D |
 | 플랫폼 | Apps in Toss (WebGL), 모바일 세로 1080×1920 |
 | 기간 | 2026.06 – 2026.10 |
-| 역할 | Unity 클라이언트 개발 |
+| 역할 | Unity 클라이언트 개발, 1인 개발 |
+| 플레이 영상 | https://youtu.be/97GO70hpKHA?si=fsGRIc_xzoOc0DsY |
+| 플레이 주소 | https://yuhahak.itch.io/thelastcommander |
 
 ## 스크립트 허브
 
